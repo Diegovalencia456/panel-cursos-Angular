@@ -1,0 +1,132 @@
+.card-lista {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.titulo-seccion {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.mensaje-vacio {
+  text-align: center;
+  padding: 40px 20px;
+  color: #94a3b8;
+}
+
+.icono-vacio {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.subtexto {
+  font-size: 0.85rem;
+  margin-top: 6px;
+}
+
+.tarjeta-curso {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  transition: all 0.2s;
+  background: #f8fafc;
+}
+
+.tarjeta-curso:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.tarjeta-curso.inactivo {
+  opacity: 0.65;
+  background: #f1f5f9;
+}
+
+.nombre-curso {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.detalle-curso {
+  font-size: 0.88rem;
+  color: #64748b;
+  margin: 3px 0;
+}
+
+.badge-estado {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.badge-activo {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.badge-inactivo {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.acciones {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.btn-estado {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 7px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn-estado:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.btn-desactivar {
+  background: #f59e0b;
+  color: white;
+}
+
+.btn-activar {
+  background: #22c55e;
+  color: white;
+}
+
+.btn-eliminar {
+  padding: 8px 16px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn-eliminar:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}

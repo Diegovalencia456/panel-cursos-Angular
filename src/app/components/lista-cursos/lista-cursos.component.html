@@ -1,0 +1,53 @@
+<div class="card-lista">
+  <h2 class="titulo-seccion">Cursos registrados</h2>
+
+  
+  
+  <div *ngIf="cursos.length === 0" class="mensaje-vacio">
+    
+    <p>No hay cursos registrados aún.</p>
+    <p class="subtexto">¡Agrega tu primer curso usando el formulario de arriba!</p>
+  </div>
+
+  
+  
+  <div
+    *ngFor="let curso of cursos"
+    class="tarjeta-curso"
+    [class.inactivo]="curso.estado === 'Inactivo'"
+  >
+    
+    <div class="info-curso">
+      <h3 class="nombre-curso">{{ curso.nombre }}</h3>
+      <p class="detalle-curso">Duracion: {{ curso.duracion }} horas</p>
+      <p class="detalle-curso">Nivel: {{ curso.nivel }}</p>
+
+      
+      <span
+        class="badge-estado"
+        [class.badge-activo]="curso.estado === 'Activo'"
+        [class.badge-inactivo]="curso.estado === 'Inactivo'"
+      >
+        {{ curso.estado }}
+      </span>
+    </div>
+
+    
+    <div class="acciones">
+      
+      <button
+        class="btn-estado"
+        [class.btn-desactivar]="curso.estado === 'Activo'"
+        [class.btn-activar]="curso.estado === 'Inactivo'"
+        (click)="cambiarEstado(curso.id)"
+      >
+        
+        {{ curso.estado === 'Activo' ? 'Desactivar' : 'Activar' }}
+      </button>
+
+      <button class="btn-eliminar" (click)="eliminarCurso(curso.id)">
+        Eliminar
+      </button>
+    </div>
+  </div>
+</div>
